@@ -1,11 +1,14 @@
 # Themis
 
-[![Build Status](https://github.com/xmidt-org/themis/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/themis/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/themis/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/themis?branch=main)
-[![Go Report Card](https://goreportcard.com/badge/github.com/xmidt-org/themis)](https://goreportcard.com/report/github.com/xmidt-org/themis)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=xmidt-org_themis&metric=alert_status)](https://sonarcloud.io/dashboard?id=xmidt-org_themis)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/themis/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/themis.svg)](CHANGELOG.md)
+[![Build Status](https://github.com/rdkcentral/themis/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/themis/actions/workflows/ci.yml)
+[![Go Report Card](https://goreportcard.com/badge/github.com/rdkcentral/themis)](https://goreportcard.com/report/github.com/rdkcentral/themis)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/themis/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/themis.svg)](CHANGELOG.md)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/themis](https://github.com/xmidt-org/themis).
+> The Go module path is now `github.com/rdkcentral/themis/v2`. To migrate, change
+> imports of `github.com/xmidt-org/themis/v2` to `github.com/rdkcentral/themis/v2`.
 
 ## Summary
 
@@ -33,7 +36,7 @@ There are three main endpoints (directly mapped to servers `key`, `issuer` and `
 - GET `/keys/{KID}`           - PEM format
 - GET `/keys/{KID}/key.json`  - JWK format
 
-This endpoint allows fetching the public portion of the key that themis uses to sign JWT tokens. For example, [Talaria](https://github.com/xmidt-org/talaria) can use this endpoint to verify the signature of tokens which devices present when they attempt to connect to XMiDT.
+This endpoint allows fetching the public portion of the key that themis uses to sign JWT tokens. For example, [Talaria](https://github.com/rdkcentral/talaria) can use this endpoint to verify the signature of tokens which devices present when they attempt to connect to XMiDT.
 
 Configuration for this endpoint is required when the `issue` endpoint is configured and vice versa.
 

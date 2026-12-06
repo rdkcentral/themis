@@ -8,7 +8,7 @@ import (
 	"regexp"
 	"time"
 
-	"github.com/xmidt-org/themis/v2/key"
+	"github.com/rdkcentral/themis/v2/key"
 )
 
 const (

@@ -9,11 +9,11 @@ import (
 	"time"
 
 	"github.com/go-kit/kit/endpoint"
+	"github.com/rdkcentral/themis/v2"
+	"github.com/rdkcentral/themis/v2/config"
+	"github.com/rdkcentral/themis/v2/token"
 	"github.com/spf13/viper"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/themis/v2"
-	"github.com/xmidt-org/themis/v2/config"
-	"github.com/xmidt-org/themis/v2/token"
 	"go.uber.org/fx"
 )
 

@@ -1,4 +1,4 @@
-module github.com/xmidt-org/themis/v2
+module github.com/rdkcentral/themis/v2
 
 go 1.27.3
 

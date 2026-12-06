@@ -5,8 +5,8 @@ package key
 import (
 	"testing"
 
+	"github.com/rdkcentral/themis/v2/random"
 	"github.com/stretchr/testify/assert"
-	"github.com/xmidt-org/themis/v2/random"
 	"go.uber.org/fx"
 	"go.uber.org/fx/fxtest"
 )
