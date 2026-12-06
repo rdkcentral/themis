@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: 2017 Comcast Cable Communications Management, LLC
+# SPDX-License-Identifier: Apache-2.0
+# Simple test configuration for themis
+
+servers:
+  key:
+    address: :6500
+    disableHTTPKeepAlives: true
+    header:
+      X-Midt-Server:
+        - issuer
+      X-Midt-Version:
+        - test
+
+  issuer:
+    address: :6501
+    disableHTTPKeepAlives: true
+    header:
+      X-Midt-Server:
+        - issuer
+      X-Midt-Version:
+        - test
+
+  metrics:
+    address: :6503
+    disableHTTPKeepAlives: true
+
+  health:
+    address: :6504
+    disableHTTPKeepAlives: true
+    header:
+      X-Midt-Server:
+        - issuer
+      X-Midt-Version:
+        - test
+
+health:
+  disableLogging: false
+  custom:
+    server: test
+
+prometheus:
+  defaultNamespace: xmidt
+  defaultSubsystem: issuer
+  constLabels:
+    test: "true"
+
+client:
+  httpClient:
+    tls:
+      minVersion: 771
+
+token:
+  alg: RS256
+  nonce: true
+  notBeforeDelta: -15s
+  duration: 24h
+  claims:
+    - key: mac
+      header: X-Midt-Mac-Address
+      parameter: mac
+    - key: serial
+      header: X-Midt-Serial-Number
+      parameter: serial
+    - key: iss
+      value: "test"
+    - key: sub
+      value: "device"
+    - key: aud
+      value: "themis"
+    - key: capabilities
+      value:
+        - x1:issuer:test:.*:all
+  metadata:
+    - key: mac
+      header: X-Midt-Mac-Address
+      parameter: mac
+    - key: serial
+      header: X-Midt-Serial-Number
+      parameter: serial
+  partnerID:
+    claim: partner-id
+    metadata: pid
+    header: X-Midt-Partner-ID
+    parameter: pid
+    default: test-partner
+  key:
+    kid: test-key
+    type: rsa
+    bits: 1024
+
+log:
+  outputPaths:
+    - stdout
+  errorOutputPaths:
+    - stderr
+  level: INFO
+  encoding: json
+
+tracing:
+  provider: "noop"

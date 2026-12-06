@@ -17,9 +17,9 @@ import (
 
 	"github.com/go-kit/kit/endpoint"
 	"github.com/prometheus/client_golang/prometheus"
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/themis/v2/random/randomtest"
 	"github.com/rdkcentral/themis/v2/xhttp/xhttpclient"
-	"github.com/xmidt-org/sallust"
 
 	"github.com/stretchr/testify/suite"
 )

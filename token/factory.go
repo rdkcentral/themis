@@ -8,8 +8,8 @@ import (
 	"fmt"
 	"sync/atomic"
 
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/themis/v2/key"
-	"github.com/xmidt-org/sallust"
 	"go.uber.org/zap"
 
 	"github.com/golang-jwt/jwt"

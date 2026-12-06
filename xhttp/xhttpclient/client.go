@@ -5,7 +5,7 @@ package xhttpclient
 import (
 	"net/http"
 
-	"github.com/xmidt-org/arrange/arrangehttp"
+	"github.com/rdkcentral/arrange/arrangehttp"
 )
 
 // Interface defines the behavior of an HTTP client.  *http.Client implements this interface.

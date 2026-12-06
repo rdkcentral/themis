@@ -5,9 +5,9 @@ package xhttpserver
 import (
 	"fmt"
 
+	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/sallust/sallusthttp"
 	"github.com/rdkcentral/themis/v2/config"
-	"github.com/xmidt-org/candlelight"
-	"github.com/xmidt-org/sallust/sallusthttp"
 	"go.opentelemetry.io/contrib/instrumentation/github.com/gorilla/mux/otelmux"
 
 	"github.com/gorilla/mux"

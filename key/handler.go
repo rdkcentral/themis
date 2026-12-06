@@ -7,7 +7,7 @@ import (
 	"errors"
 	"net/http"
 
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/sallust"
 	"go.uber.org/zap"
 
 	"github.com/go-kit/kit/endpoint"

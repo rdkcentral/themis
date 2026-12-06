@@ -8,9 +8,9 @@ import (
 	"net/http"
 	"time"
 
+	"github.com/rdkcentral/sallust"
+	"github.com/rdkcentral/sallust/sallusthttp"
 	"github.com/rdkcentral/themis/v2/xzap"
-	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/sallust/sallusthttp"
 	"go.uber.org/zap"
 
 	"github.com/justinas/alice"

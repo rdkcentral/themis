@@ -10,7 +10,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/sallust"
 
 	"github.com/gorilla/mux"
 	"github.com/lestrrat-go/jwx/jwk"

@@ -3,8 +3,8 @@
 package xhttpclient
 
 import (
+	"github.com/rdkcentral/candlelight"
 	"github.com/rdkcentral/themis/v2/config"
-	"github.com/xmidt-org/candlelight"
 	"go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp"
 
 	"go.uber.org/fx"

@@ -7,9 +7,9 @@ import (
 	"net/http"
 	"testing"
 
+	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/themis/v2/config"
-	"github.com/xmidt-org/candlelight"
-	"github.com/xmidt-org/sallust"
 
 	"github.com/gorilla/mux"
 	"github.com/justinas/alice"

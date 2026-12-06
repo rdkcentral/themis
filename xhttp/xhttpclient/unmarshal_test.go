@@ -8,9 +8,9 @@ import (
 	"net/http/httptest"
 	"testing"
 
+	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/themis/v2/config"
-	"github.com/xmidt-org/candlelight"
-	"github.com/xmidt-org/sallust"
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
