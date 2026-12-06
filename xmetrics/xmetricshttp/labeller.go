@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/xmidt-org/themis/v2/xmetrics"
+	"github.com/rdkcentral/themis/v2/xmetrics"
 )
 
 const (

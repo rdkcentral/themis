@@ -8,8 +8,8 @@ import (
 	"testing"
 
 	"github.com/gorilla/mux"
+	"github.com/rdkcentral/themis/v2/key"
 	"github.com/stretchr/testify/assert"
-	"github.com/xmidt-org/themis/v2/key"
 )
 
 func TestBuildKeyRoutes(t *testing.T) {
