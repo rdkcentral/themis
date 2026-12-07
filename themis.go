@@ -7,6 +7,8 @@ import (
 
 	"github.com/InVisionApp/go-health"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
+	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/themis/v2/config"
 	"github.com/rdkcentral/themis/v2/key"
 	"github.com/rdkcentral/themis/v2/random"
@@ -15,8 +17,6 @@ import (
 	"github.com/rdkcentral/themis/v2/xhttp/xhttpclient"
 	"github.com/rdkcentral/themis/v2/xhttp/xhttpserver"
 	"github.com/rdkcentral/themis/v2/xmetrics/xmetricshttp"
-	"github.com/xmidt-org/candlelight"
-	"github.com/xmidt-org/sallust"
 
 	"go.uber.org/fx"
 )

@@ -16,8 +16,8 @@ import (
 
 	"github.com/go-kit/kit/endpoint"
 	kithttp "github.com/go-kit/kit/transport/http"
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/themis/v2/xhttp/xhttpserver"
-	"github.com/xmidt-org/sallust"
 
 	"github.com/gorilla/mux"
 	"go.uber.org/multierr"

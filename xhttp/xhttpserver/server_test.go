@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/sallust/sallusthttp"
+	"github.com/rdkcentral/sallust"
+	"github.com/rdkcentral/sallust/sallusthttp"
 
 	"github.com/gorilla/mux"
 	"github.com/stretchr/testify/assert"

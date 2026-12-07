@@ -8,6 +8,8 @@ import (
 	"net/http"
 	"strings"
 
+	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/themis/v2/key"
 	"github.com/rdkcentral/themis/v2/token"
 	"github.com/rdkcentral/themis/v2/xhealth"
@@ -15,8 +17,6 @@ import (
 	"github.com/rdkcentral/themis/v2/xhttp/xhttpserver/pprof"
 	"github.com/rdkcentral/themis/v2/xmetrics"
 	"github.com/rdkcentral/themis/v2/xmetrics/xmetricshttp"
-	"github.com/xmidt-org/candlelight"
-	"github.com/xmidt-org/sallust"
 
 	"github.com/gorilla/mux"
 	"github.com/justinas/alice"

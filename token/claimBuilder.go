@@ -15,11 +15,11 @@ import (
 	"time"
 
 	"github.com/prometheus/client_golang/prometheus"
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/themis/v2/random"
 	"github.com/rdkcentral/themis/v2/xhttp/xhttpclient"
 	"github.com/rdkcentral/themis/v2/xhttp/xhttpserver"
 	"github.com/rdkcentral/themis/v2/xzap"
-	"github.com/xmidt-org/sallust"
 	"go.uber.org/zap"
 
 	"github.com/go-kit/kit/endpoint"
