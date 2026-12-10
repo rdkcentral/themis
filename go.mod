@@ -12,7 +12,7 @@ require (
 	github.com/lestrrat-go/jwx v1.2.31
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rdkcentral/arrange v0.5.16
-	github.com/rdkcentral/candlelight v0.4.5
+	github.com/rdkcentral/candlelight v0.4.6
 	github.com/rdkcentral/sallust v0.2.12
 	github.com/spf13/pflag v1.1.0
 	github.com/spf13/viper v1.21.0
