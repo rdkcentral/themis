@@ -12,7 +12,7 @@ require (
 	github.com/lestrrat-go/jwx v1.2.31
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rdkcentral/arrange v0.5.17
-	github.com/rdkcentral/candlelight v0.4.6
+	github.com/rdkcentral/candlelight v0.4.7
 	github.com/rdkcentral/sallust v0.2.13
 	github.com/spf13/pflag v1.1.0
 	github.com/spf13/viper v1.21.0
@@ -55,8 +55,8 @@ require (
 	github.com/prometheus/common v0.74.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
 	github.com/rdkcentral/httpaux v0.4.9 // indirect
-	github.com/rdkcentral/wrp-go/v5 v5.4.9 // indirect
-	github.com/rdkcentral/wrphttp v0.4.5 // indirect
+	github.com/rdkcentral/wrp-go/v5 v5.4.10 // indirect
+	github.com/rdkcentral/wrphttp v0.4.6 // indirect
 	github.com/sagikazarmark/locafero v0.12.0 // indirect
 	github.com/spf13/afero v1.15.0 // indirect
 	github.com/spf13/cast v1.10.0 // indirect
